@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact — Mengo Senior School</title>
+<meta name="description" content="Mengo Senior School, Kampala — heritage academic excellence since 1895.">
+<link rel="icon" href="images/badge.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header>
+  <div class="bar">Namirembe Hill, Kampala · Founded 1895 · <b>Akwana Akira Ayomba</b></div>
+  <div class="nav">
+    <a class="brand" href="index.html"><img src="images/badge.png" alt="badge"><span><b>Mengo Senior School</b><small>Kampala · Est. 1895</small></span></a>
+    <button id="burger" aria-label="Menu">☰</button>
+    <ul class="menu" id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="academics.html">Academics</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<div class="page-head"><div class="wrap"><h1>Contact &amp; Apply</h1><div class="rule"></div><p>We would love to hear from you.</p></div></div>
+<section class="wrap">
+  <div class="grid">
+    <div class="card"><h3>Address</h3><p>Namirembe Hill<br>P.O. Box 1901<br>Kampala, Uganda</p></div>
+    <div class="card"><h3>Phone</h3><p>+256 414 914 222<br>+256 772 343 434</p></div>
+    <div class="card"><h3>Email</h3><p>info@mengoss.ac.ug<br>admissions@mengoss.ac.ug</p></div>
+  </div>
+</section>
+<section class="wrap">
+  <h2 style="text-align:center">Registration Inquiry</h2><div class="rule"></div>
+  <form id="reg" novalidate>
+    <div class="field"><label>Full Name</label><input name="name" required><div class="err" data-for="name"></div></div>
+    <div class="field"><label>Email</label><input name="email" type="email" required><div class="err" data-for="email"></div></div>
+    <div class="field"><label>Phone</label><input name="phone" required><div class="err" data-for="phone"></div></div>
+    <div class="field"><label>Age (10-22)</label><input name="age" type="number" min="10" max="22" required><div class="err" data-for="age"></div></div>
+    <div class="field"><label>Level of Interest</label>
+      <select name="level" required><option value="">— Select —</option><option>O-Level (S1–S4)</option><option>A-Level (S5–S6)</option></select>
+      <div class="err" data-for="level"></div>
+    </div>
+    <div class="field"><label>Message <small id="count" style="float:right;color:var(--gray)">0/500</small></label>
+      <textarea name="msg" rows="4" maxlength="500" required></textarea>
+      <div class="err" data-for="msg"></div>
+    </div>
+    <button class="btn btn-red" type="submit">Submit Inquiry</button>
+    <div class="ok" id="done">✓ Thank you! We will be in touch within 2 working days.</div>
+  </form>
+</section>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><h4>Mengo Senior School</h4><p>A heritage of academic excellence and Christian values since 1895.</p></div>
+      <div><h4>More About Us</h4><p><a href="about.html">About</a><br><a href="academics.html">Academics</a><br><a href="gallery.html">Gallery</a><br><a href="contact.html">Contact</a></p></div>
+      <div><h4>Contact</h4><p>Namirembe Hill-Bukesa<br>Kampala, Uganda<br>+256 393 247 828<br>info@mengoss.ac.ug</p></div>
+    </div>
+    <div class="copy">© 2026 Mengo Senior School. All rights reserved.</div>
+  </div>
+</footer>
+<script src="index.js"></script>
+</body>
+</html>
