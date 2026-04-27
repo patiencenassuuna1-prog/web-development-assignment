@@ -1,7 +1,8 @@
 // === Mobile nav ===
 const burger = document.getElementById('burger');
 const menu = document.getElementById('menu');
-burger?.addEventListener('click', () => menu.classList.toggle('open'));
+burger?.addEventListener('click', () => {const isOpen = menu.classList.toggle('open');
+                                          burger.setAttribute('aria-expanded', isOpen);});
 
 // === Highlight active nav link ===
 const path = location.pathname.split('/').pop() || 'index.html';
